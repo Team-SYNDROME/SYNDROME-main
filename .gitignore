@@ -1,0 +1,11 @@
+*.pth
+*.pt
+*.pkl
+*.model
+*.bin
+*.tar.gz
+*.tar.zst
+*.log
+attempt-*/
+__pycache__/
+env-*.sh

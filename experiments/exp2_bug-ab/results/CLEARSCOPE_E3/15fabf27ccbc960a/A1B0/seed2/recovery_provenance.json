@@ -1,0 +1,15 @@
+{
+  "type": "RECOVERED_FROM_EXISTING_ARTIFACTS",
+  "reason": "TracingMetricsError caused by interleaved W&B logs",
+  "original_state": "CRITICAL",
+  "original_exit_code": 0,
+  "duration_seconds": 446.2,
+  "ram_samples": 2084,
+  "recorded_peak_ram_gib": 15.784,
+  "peak_ram_bytes": 16947940950,
+  "peak_ram_bytes_exact": false,
+  "ram_precision_note": "GiB was printed to 3 decimal places in tmux; bytes are derived approximately, not original measurement",
+  "ram_source": "member4 tmux console output",
+  "metrics_source": "/mnt/ssd4t/swupbl/experiments/bug-ab/member4/CLEARSCOPE_E3/15fabf27ccbc960a/A1B0/seed2/logs/bug_ab_A1B0_seed2.log",
+  "revision": "27761feae0ff55a460930b5f1103c13f8925d514"
+}

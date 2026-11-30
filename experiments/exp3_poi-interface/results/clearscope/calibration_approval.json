@@ -1,0 +1,10 @@
+{
+  "dataset": "CLEARSCOPE_E3",
+  "approved": true,
+  "calibration_sha256": "dfb64b359bcf891678befcbd2e24dd36b2c31627888688089dab48ec057cc7af",
+  "k": 1,
+  "alpha": 1.0,
+  "epoch": 11,
+  "approval_method": "EXPLICIT_OPERATOR_CONFIRMATION",
+  "approved_at_utc": "2026-11-24T12:13:18.753944+00:00"
+}

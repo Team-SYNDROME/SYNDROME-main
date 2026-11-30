@@ -1,0 +1,341 @@
+{
+  "dataset": "CLEARSCOPE_E3",
+  "source": "PIDSMaker main",
+  "pinned_main_sha": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "created_at_utc": "2026-11-24T17:23:22.606404+00:00",
+  "status": "ARTIFACTS_PRESENT_PENDING_METRICS",
+  "verified_result_files": 15,
+  "expected_result_files": 15,
+  "resource_check": "PASS",
+  "cache_design": {
+    "0": "PASS",
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS"
+  },
+  "recovery": {
+    "status": "AUDITED",
+    "requires_review": false,
+    "jobs": [
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      }
+    ]
+  },
+  "timing": {
+    "dataset": "CLEARSCOPE_E3",
+    "duration_type": "wall_clock",
+    "strategies": {
+      "binary": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 588.42,
+          "1": 617.2,
+          "2": 618.47,
+          "3": 600.8,
+          "4": 588.81
+        },
+        "total_seconds": 3013.7,
+        "status": "COMPLETED"
+      },
+      "topk": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 25.96,
+          "1": 26.99,
+          "2": 29.43,
+          "3": 28.56,
+          "4": 28.09
+        },
+        "total_seconds": 139.03,
+        "status": "COMPLETED"
+      },
+      "dynamic": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 30.51,
+          "1": 30.93,
+          "2": 30.05,
+          "3": 29.99,
+          "4": 33.24
+        },
+        "total_seconds": 154.72,
+        "status": "COMPLETED"
+      }
+    },
+    "status": "COMPLETED",
+    "dataset_total_seconds": 3307.45
+  },
+  "metrics": {
+    "status": "PENDING_SCHEMA_VERIFICATION",
+    "poi_count": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "triage_metrics": null,
+    "reason": "PIDSMaker results.pth 내부의 지표 키, 집계 단위 및 라벨 기준 검증 필요"
+  },
+  "files": [
+    {
+      "strategy": "binary",
+      "seed": 0,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/triage/triage/6f37a284b81a37eaf1b67d127a03fcb0aa09678bdd967b9bc7a5b0662211b668/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "014ce6bff3cdb0272a4c665b5493f0f056f4d932492db742eda0806ea8ca47fd",
+      "bytes": 788320
+    },
+    {
+      "strategy": "binary",
+      "seed": 1,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1/triage/triage/ef06533af4ae79658cd2e36365cf342810bb7ece80c929261cf67eed9aa492ca/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "2e7e04b976d7683a66406e6ca3a02c2a06f5d2bc239742a670f617e412a72fc9",
+      "bytes": 817248
+    },
+    {
+      "strategy": "binary",
+      "seed": 2,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2/triage/triage/957547b9d4ca21806a3f5729ec31e70d0892722f47f606607d62e90155d65b03/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "41e1aeee92bbde43f8f500f3ab9ba184b4117d87ae0b0fc122d0debc412a7b2d",
+      "bytes": 1032160
+    },
+    {
+      "strategy": "binary",
+      "seed": 3,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3/triage/triage/6baf2c490c1423af4f2d509f33b0c895a3db1b92be69e405384b77b41c12c662/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "0034b2c0a44bba1d5db2f57b5b19c85f5925c0cbb9fd0797ea08c7c3ad3bd37c",
+      "bytes": 777568
+    },
+    {
+      "strategy": "binary",
+      "seed": 4,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4/triage/triage/c4a6f1ea2d09839360c49917dddc16586ea220a734c562d231d87b35b00a124a/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "5a0a44b4c442fb13b8ae54bbddfd3e9d447e62e2512f70cbf328e4e6aa77202d",
+      "bytes": 768608
+    },
+    {
+      "strategy": "topk",
+      "seed": 0,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/triage/triage/abc81bce1bebf05a9e2ff61dfcec4e4ebcdd700b97bb6f6f7d9f1a9e8f08ec08/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "507bc6bee871959596fd3c6fb1410bfa032784b711cc76c35138c500cef4301a",
+      "bytes": 586208
+    },
+    {
+      "strategy": "topk",
+      "seed": 1,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1/triage/triage/d070cd0f7d2b618019878b5e0e77f32327416a021164b21f0a41ff5c59ef7608/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "e0758233e24a41ae27159fb5959642909d8717dc7e2c37d6feb3d3385b93a501",
+      "bytes": 620960
+    },
+    {
+      "strategy": "topk",
+      "seed": 2,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2/triage/triage/6e8beb20c26b7fc0ea14e670f4159e600f866fc93cd670fd7afdf053d140b315/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "405cf6e920c0d41c22b53e4ae8274fdcaf3ae02ae06ae61cc6d56e20a609a3f0",
+      "bytes": 725024
+    },
+    {
+      "strategy": "topk",
+      "seed": 3,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3/triage/triage/e3d4b5977ebc48742abb98b6595317a6a2d95deb5aa1e11f8c0c11b7bc323507/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "016506bc7d356e24ac2cd18a63f0e2343dcdde311acaca079201418d2d840591",
+      "bytes": 582880
+    },
+    {
+      "strategy": "topk",
+      "seed": 4,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4/triage/triage/ddb3f3c7b2283d247c66873846f2b0c3d12b331ee181d80c263c34ed68a5ce2f/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "bf562dfe59b2eff7f432ba67b8564aae55f462e5f53033cda7208070cb7f9a3b",
+      "bytes": 579168
+    },
+    {
+      "strategy": "dynamic",
+      "seed": 0,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/triage/triage/9efcba900058dc5d83e348889abaf642285dd39244c62dce6e4c3c9ae9cc15d8/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "173c44207ff528976bdd764134de838517e841a71876049bcc13dad26f7a8841",
+      "bytes": 730592
+    },
+    {
+      "strategy": "dynamic",
+      "seed": 1,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1/triage/triage/59173b59a117df05e677af7a71518308c790b890788d17f7ed0888ce39748de6/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "0b9fc5d03f5041e705bff0362eeb8e1eb8d5547fb18ecf7b1c8c0f2e17b8f29d",
+      "bytes": 734048
+    },
+    {
+      "strategy": "dynamic",
+      "seed": 2,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2/triage/triage/773955af36e9e2011ae9e767177654cc068c0d701bfc0a919024aaa1ea8ee10b/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "873f015a76753958571404af46131b98e49c3bc46c08c6062af2d491305c8299",
+      "bytes": 733664
+    },
+    {
+      "strategy": "dynamic",
+      "seed": 3,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3/triage/triage/628c9aa124c63aed975056147679f31e95e37d89117c495dadfee27351ed2f8a/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "cb8db8e07cfce7fe1d0f6a4854b61c5a5888487f368942bfbcc88e1ba7e0a7e1",
+      "bytes": 731680
+    },
+    {
+      "strategy": "dynamic",
+      "seed": 4,
+      "file": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4/triage/triage/0f82585d730c722745def70c22b62a0b338ec759112d60b81146b0f0af756219/CLEARSCOPE_E3/tracing_graphs/results.pth",
+      "sha256": "91ee5df55a480da5312a16b53c764e7a8e4f2ee04060bfcf9f5d54cab37f8948",
+      "bytes": 731040
+    }
+  ],
+  "limitations": [
+    "실제 Triage 성능 지표 추출 미검증",
+    "실제 중단 작업의 자동 복구 미검증",
+    "실제 PIDSMaker 전체 학습 실행 미검증"
+  ]
+}

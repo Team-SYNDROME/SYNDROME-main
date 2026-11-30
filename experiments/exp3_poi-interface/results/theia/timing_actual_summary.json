@@ -1,0 +1,60 @@
+{
+  "dataset": "THEIA_E3",
+  "duration_type": "wall_clock",
+  "strategies": {
+    "binary": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed_seconds": {
+        "0": 2018.85,
+        "1": 1626.04,
+        "2": 47568.0,
+        "3": 1591.99
+      },
+      "total_seconds": null,
+      "status": "PENDING"
+    },
+    "topk": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_seconds": {
+        "0": 203.957,
+        "1": 54.4,
+        "2": 17530.808,
+        "3": 40.061,
+        "4": 31115.097
+      },
+      "total_seconds": 48944.323,
+      "status": "COMPLETED"
+    },
+    "dynamic": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_seconds": {
+        "0": 14574.786,
+        "1": 228.415,
+        "2": 16858.161,
+        "3": 195.007,
+        "4": 16755.805
+      },
+      "total_seconds": 48612.173,
+      "status": "COMPLETED"
+    }
+  },
+  "status": "PARTIAL",
+  "dataset_total_seconds": null
+}

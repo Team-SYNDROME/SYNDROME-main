@@ -1,0 +1,102 @@
+{
+  "completion_marker": {
+    "bytes": 9,
+    "path": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/triage/triage/da20a05c8e57c502634433d171cb310787fc5ccdce48966100d7218fe10aaaf6/THEIA_E3/done.txt",
+    "sha256": "6d291878fb8130f4ad79c14c5a855447f05a889dab679de4bb4d023c3b2c2e75"
+  },
+  "database_runtime": {
+    "credential_values_saved": false,
+    "option_names": [
+      "database_host",
+      "database_user",
+      "database_password",
+      "database_port"
+    ],
+    "source": "original env-gina.sh and pids-common.sh expansion",
+    "source_files": {
+      "/mnt/ssd4t/swupbl/miniforge3/etc/profile.d/conda.sh": {
+        "bytes": 2471,
+        "path": "/mnt/ssd4t/swupbl/miniforge3/etc/profile.d/conda.sh",
+        "sha256": "64172448cead15e6539cfd480ce06e0a8c20e9d3a8de05d055b2d2f1c2123b30"
+      },
+      "/mnt/ssd4t/swupbl/scripts/env-gina.sh": {
+        "bytes": 577,
+        "path": "/mnt/ssd4t/swupbl/scripts/env-gina.sh",
+        "sha256": "bee12047256a4f034386a6e1808637ca1eb031c689359785db995bf9ba20d934"
+      },
+      "/mnt/ssd4t/swupbl/scripts/pids-common.sh": {
+        "bytes": 719,
+        "path": "/mnt/ssd4t/swupbl/scripts/pids-common.sh",
+        "sha256": "bcf8bc6ce9e0eeca7b93e08fcc2e2ce1cd23ce5d736cc3ea923abb5339088beb"
+      }
+    }
+  },
+  "exact_paths": {
+    "batching": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/batching/batching/42786ce34d2d524c32283ae63c9509db994aed1bf47ed26b7907faca6876917b/THEIA_E3",
+    "construction": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/construction/THEIA_E3/construction/ec04180ff1a129efa935b1ccf4615fc675691494841c5ef4d9ec466f1e1204d2",
+    "evaluation": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/evaluation/evaluation/be6e2330f6b089b7de0c6f60ffda84d6b0829cbfd468416a13361b6403619cd2/THEIA_E3",
+    "feat_inference": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/feat_inference/THEIA_E3/feat_inference/2db068584a05891edce50bfc4524bde978bae79b71b69e8a970131b8e5b1e395",
+    "featurization": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/featurization/THEIA_E3/featurization/b40f6dfdc06980d8062b16ce6cbc150477e040c7daae467f4c69d41789b3c08f",
+    "training": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/training/training/688576c2a9d3566ec841e444701521f05318e23741af8061e7d1c04e3a10527d/THEIA_E3",
+    "transformation": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/transformation/THEIA_E3/transformation/d42a82aba239da95e3a4da3665221eae59ece3092da3bbbe81f3431967e925f0",
+    "triage": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/triage/triage/da20a05c8e57c502634433d171cb310787fc5ccdce48966100d7218fe10aaaf6/THEIA_E3"
+  },
+  "experiment_name": "poi_theia_e3_seed4_binary_recovery_20261126_122637_291177Z",
+  "native_pool_backend": "multiprocessing.Pool",
+  "official_finalization_performed": false,
+  "official_state_modified": false,
+  "original_fingerprint": "dfbe47a335312ec95684ae6d116ea9657cb268f372056062e6c07b3755e34dbb",
+  "original_job": {
+    "artifact_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4",
+    "code_dir": "/mnt/ssd4t/swupbl/pidsmaker-poi-theia",
+    "command": [
+      "velox_poi_binary",
+      "THEIA_E3",
+      "--training.lr=0.001",
+      "--training.node_hid_dim=160",
+      "--training.node_out_dim=160",
+      "--featurization.emb_dim=256",
+      "--training.encoder.dropout=0.3",
+      "--training.num_epochs=12",
+      "--construction.time_window_size=15",
+      "--featurization.seed=4",
+      "--training.seed=4"
+    ],
+    "dataset": "THEIA_E3",
+    "seed": 4,
+    "strategy": "binary"
+  },
+  "output_dir": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z",
+  "protected_selected_inputs_unchanged": true,
+  "resource_scope": "triage_recovery_only",
+  "results": {
+    "bytes": 296352,
+    "path": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/triage/triage/da20a05c8e57c502634433d171cb310787fc5ccdce48966100d7218fe10aaaf6/THEIA_E3/tracing_graphs/results.pth",
+    "sha256": "64e5a8835ab9ea96aa5e912a8fbc5f6fcd3123d55c898cd01537227aedcbe4a2"
+  },
+  "selected_epoch": "model_epoch_11",
+  "source_files": {
+    "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/config/pipeline.py": {
+      "bytes": 40989,
+      "path": "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/config/pipeline.py",
+      "sha256": "05e7dd7b09befa2db9a66886f530f8450cd23d41b11cf25f0072898091afd68d"
+    },
+    "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/main.py": {
+      "bytes": 12854,
+      "path": "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/main.py",
+      "sha256": "cbd84223b859d9c820f85f0cb8b77cc5fb5fd5ee1c5b48fa20254f6b0355e84f"
+    },
+    "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/tasks/triage.py": {
+      "bytes": 5906,
+      "path": "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/tasks/triage.py",
+      "sha256": "7b10dc2049cb91e4aff9e82c827d4d2ad958ab34ef0469fa92b1d90db0b55a13"
+    },
+    "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/triage/tracing_methods/depimpact.py": {
+      "bytes": 7150,
+      "path": "/mnt/ssd4t/swupbl/pidsmaker-poi-theia/pidsmaker/triage/tracing_methods/depimpact.py",
+      "sha256": "eb3cbafc894a4260d1ed67da8de6ab3656037f0b0c54d70869adfa1edb4fe57c"
+    }
+  },
+  "status": "TRIAGE_RECOVERY_EXECUTED",
+  "workers": 1
+}

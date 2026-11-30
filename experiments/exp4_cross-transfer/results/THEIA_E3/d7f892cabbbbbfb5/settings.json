@@ -1,0 +1,13 @@
+{
+  "commit": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "source": "THEIA_E3",
+  "settings": {
+    "training.lr": 0.001,
+    "training.node_hid_dim": 160,
+    "training.node_out_dim": 160,
+    "featurization.emb_dim": 256,
+    "training.encoder.dropout": 0.3,
+    "training.num_epochs": 12,
+    "construction.time_window_size": 15
+  }
+}

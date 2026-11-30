@@ -1,0 +1,2 @@
+dataset,condition,seed,revision,evaluation_epoch,triage_epoch,epoch_match,adp_score,discrimination,precision,recall,fscore,mcc,tp,fp,tn,fn,fpr,tracing_precision,tracing_recall,tracing_fscore,tracing_mcc,tracing_tp,tracing_fp,tracing_tn,tracing_fn,tracing_fpr,peak_ram_bytes,peak_ram_gib,ram_samples
+CADETS_E3,A0B0,4,27761feae0ff55a460930b5f1103c13f8925d514,7,11,False,0.289,-0.1384,0.0,0.0,0.0,-4e-05,0,2,281515,68,7.1e-06,0.00153,0.22059,0.00304,0.01575,15,9790,271727,53,0.0347759,42742206464,39.80678176879883,5282

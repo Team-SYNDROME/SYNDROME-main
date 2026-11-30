@@ -1,0 +1,209 @@
+{
+  "dataset": "CADETS_E3",
+  "code_base_commit": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "created_at_utc": "2026-11-20T11:10:59.617258+00:00",
+  "execution_state": "NEW",
+  "timing": {
+    "status": "PENDING"
+  },
+  "records": [
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 0,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 1,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 2,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 3,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 4,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 0,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 1,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 2,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 3,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 4,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 0,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 1,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 2,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 3,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 4,
+      "state": "NOT_RUN",
+      "artifact_verified": false,
+      "poi": {
+        "status": "PENDING"
+      },
+      "metrics": {
+        "status": "PENDING"
+      }
+    }
+  ],
+  "verified_jobs": 0,
+  "metrics_complete": false,
+  "research_limitation": "기존 triage.py에서 Test MCC 최대값으로 model epoch를 선택하는 코드 확인. 성능 비교의 독립적 Test 평가 한계 검토 필요."
+}

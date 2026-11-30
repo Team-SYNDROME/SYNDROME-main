@@ -1,0 +1,16 @@
+dataset,strategy,seed,selected_epoch,validation_loss,test_best_adp_epoch_reference,test_best_adp_reference,before_mcc,after_mcc,delta_mcc,report_json
+CLEARSCOPE_E3,binary,0,11,0.5416074273304907,,,-0.00599,0.00501,0.011,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/binary/seed_0/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,binary,1,11,0.5414486294347175,,,-0.00587,0.00498,0.01085,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/binary/seed_1/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,binary,2,11,0.5462555221774066,,,-0.00587,0.00431,0.01018,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/binary/seed_2/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,binary,3,11,0.5488592160639719,,,-0.00594,0.00519,0.011130000000000001,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/binary/seed_3/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,binary,4,11,0.5570816990805595,,,-0.00591,0.0053,0.011210000000000001,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/binary/seed_4/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,topk,0,11,0.5416074273304907,,,-0.00599,-0.00279,0.0031999999999999997,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/topk/seed_0/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,topk,1,11,0.5414486294347175,,,-0.00587,-0.00294,0.0029300000000000003,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/topk/seed_1/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,topk,2,11,0.5462555221774066,,,-0.00587,-0.00298,0.00289,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/topk/seed_2/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,topk,3,11,0.5488592160639719,,,-0.00594,-0.00276,0.00318,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/topk/seed_3/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,topk,4,11,0.5570816990805595,,,-0.00591,-0.00276,0.0031500000000000005,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/topk/seed_4/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,dynamic,0,11,0.5416074273304907,,,-0.00599,-0.00297,0.0030199999999999997,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/dynamic/seed_0/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,dynamic,1,11,0.5414486294347175,,,-0.00587,-0.0031,0.0027700000000000003,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/dynamic/seed_1/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,dynamic,2,11,0.5462555221774066,,,-0.00587,-0.00311,0.0027600000000000003,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/dynamic/seed_2/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,dynamic,3,11,0.5488592160639719,,,-0.00594,-0.00295,0.00299,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/dynamic/seed_3/attempt_001/epoch_verified_metrics.json
+CLEARSCOPE_E3,dynamic,4,11,0.5570816990805595,,,-0.00591,-0.00293,0.0029800000000000004,/mnt/ssd4t/swupbl/experiments/poi-epoch-fix-JyIZ0XLb/batch/clearscope/dynamic/seed_4/attempt_001/epoch_verified_metrics.json

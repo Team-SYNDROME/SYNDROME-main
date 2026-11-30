@@ -1,0 +1,2 @@
+{"backend": "multiprocessing.Pool", "event": "native_pool_started", "monotonic_seconds": 1269103.040255211, "processes": 1, "worker_pids": [225074]}
+{"backend": "multiprocessing.Pool", "event": "native_pool_completed", "monotonic_seconds": 1301198.950968431, "processes": 1, "result_count": 1, "worker_pids": [225074]}

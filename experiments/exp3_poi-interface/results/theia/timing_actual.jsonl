@@ -1,0 +1,14 @@
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 0, "duration_seconds": 2018.85, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 1, "duration_seconds": 1626.04, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 2, "duration_seconds": 47568.0, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 3, "duration_seconds": 1591.99, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "topk", "seed": 0, "duration_seconds": 203.95677014579996, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "topk", "seed": 1, "duration_seconds": 54.39988656481728, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "topk", "seed": 2, "duration_seconds": 17530.808362143114, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "topk", "seed": 3, "duration_seconds": 40.06111855711788, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "topk", "seed": 4, "duration_seconds": 31115.097261484014, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "dynamic", "seed": 0, "duration_seconds": 14574.785703523085, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "dynamic", "seed": 1, "duration_seconds": 228.41456050192937, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "dynamic", "seed": 2, "duration_seconds": 16858.160516476026, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "dynamic", "seed": 3, "duration_seconds": 195.00734726595692, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "dynamic", "seed": 4, "duration_seconds": 16755.804515592987, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}

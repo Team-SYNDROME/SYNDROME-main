@@ -9,3 +9,10 @@
 attempt-*/
 __pycache__/
 env-*.sh
+locks/
+.*-backup-*/
+.recovery-archive/
+*.py.before-*
+*.py.pre-*
+*.py.before_*
+recovery-evidence/

@@ -1,0 +1,226 @@
+{
+  "dataset": "CADETS_E3",
+  "code_base": "PIDSMaker main",
+  "base_commit_sha": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "status": "PARTIAL",
+  "strategies": [
+    "binary",
+    "topk",
+    "dynamic"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timing": {
+    "dataset": "CADETS_E3",
+    "duration_type": "wall_clock",
+    "strategies": {
+      "binary": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 1021.76,
+          "1": 1057.66,
+          "2": 988.39,
+          "3": 962.85,
+          "4": 984.96
+        },
+        "total_seconds": 5015.62,
+        "status": "COMPLETED"
+      },
+      "topk": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 36.42,
+          "1": 74.75,
+          "2": 18.79,
+          "3": 18.25,
+          "4": 18.98
+        },
+        "total_seconds": 167.19,
+        "status": "COMPLETED"
+      },
+      "dynamic": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 36.04,
+          "1": 617.25,
+          "2": 859.13,
+          "3": 37.51,
+          "4": 488.57
+        },
+        "total_seconds": 2038.5,
+        "status": "COMPLETED"
+      }
+    },
+    "status": "COMPLETED",
+    "dataset_total_seconds": 7221.31
+  },
+  "metrics": {
+    "status": "NOT_YET_VERIFIED",
+    "reason": "results.pth 내부 지표 구조와 실제 평가값 매핑 검증 필요"
+  },
+  "recovery": {
+    "status": "AUDITED",
+    "requires_review": false,
+    "jobs": [
+      {
+        "dataset": "CADETS_E3",
+        "seed": 0,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 0,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 0,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 1,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 1,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 1,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 2,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 2,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 2,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 3,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 3,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 3,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 4,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 4,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CADETS_E3",
+        "seed": 4,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4",
+        "error": null
+      }
+    ]
+  },
+  "calibration_sha256": "8176979444357cdbee0eb7caa064e4249c1d177dfaffa0611fb91b08116476ce"
+}

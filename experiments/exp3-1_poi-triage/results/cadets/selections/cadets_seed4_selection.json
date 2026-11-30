@@ -1,0 +1,62 @@
+{
+  "dataset": "CADETS_E3",
+  "seed": 4,
+  "selected_epoch": 5,
+  "selection_method": "MIN_VALIDATION_LOSS",
+  "selected_validation_loss": 0.6398222286613321,
+  "test_metrics_used_for_selection": false,
+  "candidate_epochs": [
+    {
+      "epoch": 0,
+      "mean_validation_loss": 0.7674734142253293,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_0"
+    },
+    {
+      "epoch": 1,
+      "mean_validation_loss": 0.7485975598038126,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_1"
+    },
+    {
+      "epoch": 3,
+      "mean_validation_loss": 0.7826835677343756,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_3"
+    },
+    {
+      "epoch": 5,
+      "mean_validation_loss": 0.6398222286613321,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_5"
+    },
+    {
+      "epoch": 7,
+      "mean_validation_loss": 0.6656500335262153,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_7"
+    },
+    {
+      "epoch": 9,
+      "mean_validation_loss": 0.6496711525656984,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_9"
+    },
+    {
+      "epoch": 11,
+      "mean_validation_loss": 0.679193300505716,
+      "event_count": 520897,
+      "csv_count": 566,
+      "validation_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/training/training/3ef238425f684afd0b06b55a85ffd2f7de08e9d99d2a3f1aed8625d3adeef5c6/CADETS_E3/edge_losses/val/model_epoch_11"
+    }
+  ],
+  "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/evaluation/evaluation/9187e563eb2f1b1c6eef291f52a2e51503227d17854cb7607442fd6cc8b5e90b/CADETS_E3/precision_recall_dir/stats_model_epoch_5.pth",
+  "result_path": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/evaluation/evaluation/9187e563eb2f1b1c6eef291f52a2e51503227d17854cb7607442fd6cc8b5e90b/CADETS_E3/precision_recall_dir/result_model_epoch_5.pth",
+  "status": "SELECTED_PENDING_TRIAGE"
+}

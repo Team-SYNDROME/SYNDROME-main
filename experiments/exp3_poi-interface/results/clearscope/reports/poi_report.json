@@ -1,0 +1,226 @@
+{
+  "dataset": "CLEARSCOPE_E3",
+  "code_base": "PIDSMaker main",
+  "base_commit_sha": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "status": "PARTIAL",
+  "strategies": [
+    "binary",
+    "topk",
+    "dynamic"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timing": {
+    "dataset": "CLEARSCOPE_E3",
+    "duration_type": "wall_clock",
+    "strategies": {
+      "binary": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 588.42,
+          "1": 617.2,
+          "2": 618.47,
+          "3": 600.8,
+          "4": 588.81
+        },
+        "total_seconds": 3013.7,
+        "status": "COMPLETED"
+      },
+      "topk": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 25.96,
+          "1": 26.99,
+          "2": 29.43,
+          "3": 28.56,
+          "4": 28.09
+        },
+        "total_seconds": 139.03,
+        "status": "COMPLETED"
+      },
+      "dynamic": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 30.51,
+          "1": 30.93,
+          "2": 30.05,
+          "3": 29.99,
+          "4": 33.24
+        },
+        "total_seconds": 154.72,
+        "status": "COMPLETED"
+      }
+    },
+    "status": "COMPLETED",
+    "dataset_total_seconds": 3307.45
+  },
+  "metrics": {
+    "status": "NOT_YET_VERIFIED",
+    "reason": "results.pth 내부 지표 구조와 실제 평가값 매핑 검증 필요"
+  },
+  "recovery": {
+    "status": "AUDITED",
+    "requires_review": false,
+    "jobs": [
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 0,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 1,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_1",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 2,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_2",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 3,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_3",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "binary",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "dynamic",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      },
+      {
+        "dataset": "CLEARSCOPE_E3",
+        "seed": 4,
+        "strategy": "topk",
+        "state": "COMPLETED",
+        "action": "REVALIDATE_BEFORE_SKIP",
+        "artifact": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_4",
+        "error": null
+      }
+    ]
+  },
+  "calibration_sha256": "dfb64b359bcf891678befcbd2e24dd36b2c31627888688089dab48ec057cc7af"
+}

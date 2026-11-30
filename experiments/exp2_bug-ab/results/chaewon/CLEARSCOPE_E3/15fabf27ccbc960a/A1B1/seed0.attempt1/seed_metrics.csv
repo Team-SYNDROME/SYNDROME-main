@@ -1,0 +1,2 @@
+dataset,condition,seed,revision,evaluation_epoch,triage_epoch,epoch_match,adp_score,discrimination,precision,recall,fscore,mcc,tp,fp,tn,fn,fpr,tracing_precision,tracing_recall,tracing_fscore,tracing_mcc,tracing_tp,tracing_fp,tracing_tn,tracing_fn,tracing_fpr,peak_ram_bytes,peak_ram_gib,ram_samples
+CLEARSCOPE_E3,A1B1,0,27761feae0ff55a460930b5f1103c13f8925d514,11,0,False,0.091,-0.312,7e-05,0.02439,0.00014,-0.00599,1,14368,96994,40,0.1290207,0.00014,0.04878,0.00029,-0.00439,2,13847,97515,39,0.1243422,16814034944,15.659290313720703,2089

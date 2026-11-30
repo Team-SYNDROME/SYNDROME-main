@@ -1,0 +1,10 @@
+{
+  "dataset": "CADETS_E3",
+  "approved": true,
+  "calibration_sha256": "8176979444357cdbee0eb7caa064e4249c1d177dfaffa0611fb91b08116476ce",
+  "k": 2,
+  "alpha": 0.9999999191207389,
+  "epoch": 11,
+  "approval_method": "EXPLICIT_OPERATOR_CONFIRMATION",
+  "approved_at_utc": "2026-11-23T17:44:04.826711+00:00"
+}

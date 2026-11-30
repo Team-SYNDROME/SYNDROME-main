@@ -1,0 +1,17 @@
+{
+  "dataset": "CADETS_E3",
+  "selected_epoch": 11,
+  "candidate_epochs": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+  ],
+  "selection_method": "LAST_COMMON_VALIDATION_EPOCH",
+  "selection_reason": "5개 Seed 모두에서 존재하는 가장 마지막 Validation epoch를 동일하게 사용",
+  "test_metrics_used_for_selection": false,
+  "status": "EPOCH_SELECTED_PENDING_APPROVAL"
+}

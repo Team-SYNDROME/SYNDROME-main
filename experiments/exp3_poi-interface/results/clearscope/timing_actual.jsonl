@@ -1,0 +1,15 @@
+{"dataset": "CLEARSCOPE_E3", "strategy": "binary", "seed": 0, "duration_seconds": 588.42, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "binary", "seed": 1, "duration_seconds": 617.2, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "binary", "seed": 2, "duration_seconds": 618.47, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "binary", "seed": 3, "duration_seconds": 600.8, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "binary", "seed": 4, "duration_seconds": 588.81, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "topk", "seed": 0, "duration_seconds": 25.96, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "topk", "seed": 1, "duration_seconds": 26.99, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "topk", "seed": 2, "duration_seconds": 29.43, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "topk", "seed": 3, "duration_seconds": 28.56, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "topk", "seed": 4, "duration_seconds": 28.09, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "dynamic", "seed": 0, "duration_seconds": 30.51, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "dynamic", "seed": 1, "duration_seconds": 30.93, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "dynamic", "seed": 2, "duration_seconds": 30.05, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "dynamic", "seed": 3, "duration_seconds": 29.99, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CLEARSCOPE_E3", "strategy": "dynamic", "seed": 4, "duration_seconds": 33.24, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}

@@ -1,0 +1,426 @@
+{
+  "status": "CALIBRATED_PENDING_REVIEW",
+  "dataset": "THEIA_E3",
+  "source_split": "validation",
+  "method": "five_seed_median_score_gap",
+  "candidate_ratios": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "selected_ratio": 0.005,
+  "k": 2,
+  "alpha": 1.0,
+  "candidate_summary": [
+    {
+      "ratio": 0.005,
+      "ratio_percent": 0.5,
+      "five_seed_median_gap": 1.8417725808685505e-07,
+      "five_seed_median_k": 2,
+      "five_seed_median_alpha": 1.0,
+      "seed_details": {
+        "0": {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.3465549948339077e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        "1": {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.978127144326679e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        "2": {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 0.0,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        "3": {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.8417725808685505e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        "4": {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 0.00010142223070153015,
+          "median_alpha": 0.9999999234884492,
+          "valid_alpha_windows": 271
+        }
+      }
+    },
+    {
+      "ratio": 0.01,
+      "ratio_percent": 1.0,
+      "five_seed_median_gap": 2.1547231261585005e-08,
+      "five_seed_median_k": 3,
+      "five_seed_median_alpha": 0.8042817258065195,
+      "seed_details": {
+        "0": {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 2.1547231261585005e-08,
+          "median_alpha": 0.6860339790637622,
+          "valid_alpha_windows": 271
+        },
+        "1": {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 6.170087305693232e-08,
+          "median_alpha": 0.9994491205005659,
+          "valid_alpha_windows": 271
+        },
+        "2": {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 0.0,
+          "median_alpha": 0.9999997929718069,
+          "valid_alpha_windows": 271
+        },
+        "3": {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 0.0,
+          "median_alpha": 0.8042817258065195,
+          "valid_alpha_windows": 271
+        },
+        "4": {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 2.999548477963665e-08,
+          "median_alpha": 0.44194794166601425,
+          "valid_alpha_windows": 271
+        }
+      }
+    },
+    {
+      "ratio": 0.02,
+      "ratio_percent": 2.0,
+      "five_seed_median_gap": 0.0,
+      "five_seed_median_k": 6,
+      "five_seed_median_alpha": 0.5412069771176474,
+      "seed_details": {
+        "0": {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.5370268983516252,
+          "valid_alpha_windows": 271
+        },
+        "1": {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.9925596727518006,
+          "valid_alpha_windows": 271
+        },
+        "2": {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.7444574798860841,
+          "valid_alpha_windows": 271
+        },
+        "3": {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.5412069771176474,
+          "valid_alpha_windows": 271
+        },
+        "4": {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.43874496563569243,
+          "valid_alpha_windows": 271
+        }
+      }
+    },
+    {
+      "ratio": 0.05,
+      "ratio_percent": 5.0,
+      "five_seed_median_gap": 0.0,
+      "five_seed_median_k": 15,
+      "five_seed_median_alpha": 0.4783821442943848,
+      "seed_details": {
+        "0": {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.48470153762566354,
+          "valid_alpha_windows": 271
+        },
+        "1": {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.4783821442943848,
+          "valid_alpha_windows": 271
+        },
+        "2": {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.7381310700167709,
+          "valid_alpha_windows": 271
+        },
+        "3": {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.37604668175614425,
+          "valid_alpha_windows": 271
+        },
+        "4": {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.27816000619437653,
+          "valid_alpha_windows": 271
+        }
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "validation_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_0/training/training/bc2e0eae042c7ea48262f0cd5a3768c9ff9d0eb9292cf14dc6692018fa6ab606/THEIA_E3/edge_losses/val/model_epoch_11",
+      "validation_csv_count": 271,
+      "validation_sha256": "9fdc9df8cb1e7ac53dec3a4694c952fed6e9d7b78f2bc9926143b3fd0986710e",
+      "windows": 271,
+      "nonempty_windows": 271,
+      "candidate_summary": [
+        {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.3465549948339077e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 2.1547231261585005e-08,
+          "median_alpha": 0.6860339790637622,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.5370268983516252,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.48470153762566354,
+          "valid_alpha_windows": 271
+        }
+      ]
+    },
+    "1": {
+      "validation_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_1/training/training/731f35aff15ee0905064e8ff91485604fbda0d188950f075b511cb17eb1eecab/THEIA_E3/edge_losses/val/model_epoch_11",
+      "validation_csv_count": 271,
+      "validation_sha256": "0051a4fd69ddf17743be9d8a58334292e4b8529091da43b1d50eb1ca0fdb1fa8",
+      "windows": 271,
+      "nonempty_windows": 271,
+      "candidate_summary": [
+        {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.978127144326679e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 6.170087305693232e-08,
+          "median_alpha": 0.9994491205005659,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.9925596727518006,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.4783821442943848,
+          "valid_alpha_windows": 271
+        }
+      ]
+    },
+    "2": {
+      "validation_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_2/training/training/6a7b7ff064283f25756212d7eb9262cfee409bb6b2f49b8947e74f6089dfe0b1/THEIA_E3/edge_losses/val/model_epoch_11",
+      "validation_csv_count": 271,
+      "validation_sha256": "efc1d39b49f6b39477c386f50aa98e3cfdd9f2c9b3fe96ab873aa7f65969016f",
+      "windows": 271,
+      "nonempty_windows": 271,
+      "candidate_summary": [
+        {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 0.0,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 0.0,
+          "median_alpha": 0.9999997929718069,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.7444574798860841,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.7381310700167709,
+          "valid_alpha_windows": 271
+        }
+      ]
+    },
+    "3": {
+      "validation_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_3/training/training/b1394137c327b24f302b4c7746fdde09f77a94b0a6505af9ae3f319d0124bb5c/THEIA_E3/edge_losses/val/model_epoch_11",
+      "validation_csv_count": 271,
+      "validation_sha256": "cf6e0e31b25e1f0c4c7beeb94d97fe3ab5d530cdfe74b3c9330d48fff39bd078",
+      "windows": 271,
+      "nonempty_windows": 271,
+      "candidate_summary": [
+        {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 1.8417725808685505e-07,
+          "median_alpha": 1.0,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 0.0,
+          "median_alpha": 0.8042817258065195,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.5412069771176474,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.37604668175614425,
+          "valid_alpha_windows": 271
+        }
+      ]
+    },
+    "4": {
+      "validation_dir": "/mnt/ssd4t/swupbl/experiments/poi/theia/seed_4/training/training/688576c2a9d3566ec841e444701521f05318e23741af8061e7d1c04e3a10527d/THEIA_E3/edge_losses/val/model_epoch_11",
+      "validation_csv_count": 271,
+      "validation_sha256": "f03051d7220ba227b0b4fd683ef2b62bf0f5ea11eff8d472a251b25fa7f6a233",
+      "windows": 271,
+      "nonempty_windows": 271,
+      "candidate_summary": [
+        {
+          "ratio": 0.005,
+          "ratio_percent": 0.5,
+          "median_k": 2,
+          "median_gap": 0.00010142223070153015,
+          "median_alpha": 0.9999999234884492,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.01,
+          "ratio_percent": 1.0,
+          "median_k": 3,
+          "median_gap": 2.999548477963665e-08,
+          "median_alpha": 0.44194794166601425,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.02,
+          "ratio_percent": 2.0,
+          "median_k": 6,
+          "median_gap": 0.0,
+          "median_alpha": 0.43874496563569243,
+          "valid_alpha_windows": 271
+        },
+        {
+          "ratio": 0.05,
+          "ratio_percent": 5.0,
+          "median_k": 15,
+          "median_gap": 0.0,
+          "median_alpha": 0.27816000619437653,
+          "valid_alpha_windows": 271
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Attack labels and Test data are not used.",
+    "Seed identity is supplied by the operator and must be verified.",
+    "Score-gap calibration does not optimize detection accuracy.",
+    "POI scores are computed offline using validation windows."
+  ]
+}

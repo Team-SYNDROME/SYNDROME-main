@@ -1,0 +1,65 @@
+{
+  "eval_task_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3",
+  "dataset": "CLEARSCOPE_E3",
+  "edge_losses_dir": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/training/training/426154d9a6c1d83b97634b928a5557c7b0cfd3b76dba3338ff95bba6eb074a7c/CLEARSCOPE_E3/edge_losses",
+  "trained_models_dir": null,
+  "preprocessed_graphs_dir": null,
+  "epochs": [
+    {
+      "epoch": "0",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_0.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_0.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_0.pth",
+      "adp": 0.034,
+      "disc_score": -0.0009
+    },
+    {
+      "epoch": "1",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_1.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_1.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_1.pth",
+      "adp": 0.026,
+      "disc_score": -0.1514
+    },
+    {
+      "epoch": "11",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_11.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_11.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_11.pth",
+      "adp": 0.091,
+      "disc_score": -0.312
+    },
+    {
+      "epoch": "3",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_3.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_3.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_3.pth",
+      "adp": 0.011,
+      "disc_score": -0.0319
+    },
+    {
+      "epoch": "5",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_5.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_5.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_5.pth",
+      "adp": 0.062,
+      "disc_score": -0.1279
+    },
+    {
+      "epoch": "7",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_7.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_7.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_7.pth",
+      "adp": 0.05,
+      "disc_score": -0.2227
+    },
+    {
+      "epoch": "9",
+      "stats_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/stats_model_epoch_9.pth",
+      "scores_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/scores_model_epoch_9.pkl",
+      "result_path": "/mnt/ssd4t/swupbl/experiments/poi/clearscope/seed_0/evaluation/evaluation/48a87eea71fd266c61187e45145b866363a34e63e96be9b12a4f4493499d52be/CLEARSCOPE_E3/precision_recall_dir/result_model_epoch_9.pth",
+      "adp": 0.02,
+      "disc_score": -0.2756
+    }
+  ]
+}

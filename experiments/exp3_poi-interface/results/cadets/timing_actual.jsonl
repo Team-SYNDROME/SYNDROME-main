@@ -1,0 +1,15 @@
+{"dataset": "CADETS_E3", "strategy": "binary", "seed": 0, "duration_seconds": 1021.76, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "binary", "seed": 1, "duration_seconds": 1057.66, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "binary", "seed": 2, "duration_seconds": 988.39, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "binary", "seed": 3, "duration_seconds": 962.85, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "binary", "seed": 4, "duration_seconds": 984.96, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "topk", "seed": 0, "duration_seconds": 36.42, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "topk", "seed": 1, "duration_seconds": 74.75, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "topk", "seed": 2, "duration_seconds": 18.79, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "topk", "seed": 3, "duration_seconds": 18.25, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "topk", "seed": 4, "duration_seconds": 18.98, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "dynamic", "seed": 0, "duration_seconds": 36.04, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "dynamic", "seed": 1, "duration_seconds": 617.25, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "dynamic", "seed": 2, "duration_seconds": 859.13, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "dynamic", "seed": 3, "duration_seconds": 37.51, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "CADETS_E3", "strategy": "dynamic", "seed": 4, "duration_seconds": 488.57, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}

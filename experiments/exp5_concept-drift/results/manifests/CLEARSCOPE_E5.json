@@ -1,0 +1,72 @@
+[
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-08",
+    "original_split": "train",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-09",
+    "original_split": "train",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-10",
+    "original_split": "train",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-11",
+    "original_split": "train",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-12",
+    "original_split": "train",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-13",
+    "original_split": "val",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-14",
+    "original_split": "test",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-15",
+    "original_split": "test",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-16",
+    "original_split": "unused",
+    "role": "evaluation",
+    "status": "planned"
+  },
+  {
+    "dataset": "CLEARSCOPE_E5",
+    "date": "2019-05-17",
+    "original_split": "test",
+    "role": "evaluation",
+    "status": "planned"
+  }
+]

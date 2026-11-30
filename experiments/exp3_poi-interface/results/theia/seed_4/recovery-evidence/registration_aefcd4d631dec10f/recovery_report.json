@@ -1,0 +1,93 @@
+{
+  "status": "TRIAGE_RECOVERY_COMPLETED",
+  "job": {
+    "dataset": "THEIA_E3",
+    "strategy": "binary",
+    "seed": 4
+  },
+  "official_finalization_performed": false,
+  "official_state_modified": false,
+  "resource_scope": "triage_recovery_only",
+  "full_pipeline_resources_available": false,
+  "output_dir": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z",
+  "preflight_report": "/mnt/ssd4t/swupbl/experiments/gina/poi-seed4-recovery-preflight/20261126_115019_608119Z/preflight_report.json",
+  "protected_before": {
+    "manifest": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z/protected_before.jsonl",
+    "manifest_sha256": "4f1b7c0d0806cba43a3f5c9c80efb704de2a19af670611d31011982c1aa1bcb3",
+    "scope": "seven_cached_stages_plus_official_state_timing_and_completed_seed_evidence",
+    "regular_files": 37757,
+    "symlinks": 1,
+    "directories": 48,
+    "logical_bytes": 27186496724
+  },
+  "failed_triage": {
+    "status": "ORIGINAL_TARGET_ABSENT"
+  },
+  "supervisor": {
+    "status": "CHILD_EXITED_OK",
+    "started_at": "2026-11-26T12:27:00.457664+00:00",
+    "started_child": true,
+    "resource_scope": "triage_recovery_only",
+    "full_pipeline_resources_available": false,
+    "measurement_method": "owned_session_and_observed_descendants_aggregate_rss_sampled",
+    "signal_method": "pidfd_plus_start_ticks",
+    "interval_seconds": 1,
+    "start_available_gib": 112,
+    "available_floor_gib": 12,
+    "minimum_disk_gib": 100,
+    "samples": 31410,
+    "ram_samples": 31410,
+    "peak_ram_bytes": 105973370880,
+    "peak_ram_gib": 98.69539260864258,
+    "snapshot_errors_total": 5305,
+    "argv_sha256": "40c9f0e21da1ee678cc32a2bb088dd8551fde0f07328349d586ee692a257476c",
+    "model_execution_completed_verified": false,
+    "official_state_modified": false,
+    "limitations": [
+      "현재 복구 구간만 관찰하며 전체 파이프라인 값이 아님",
+      "RSS 공유 페이지 중복 합산 및 샘플 사이 피크 누락 가능",
+      "프로세스 스냅샷은 비원자적이며 이미 분리된 자손 누락 가능",
+      "가용 RAM 하한은 시스템 MemAvailable 기준이며 cgroup 제한은 별도 점검 필요",
+      "감독 부하는 작지만 0은 아니며 완료나 OOM 방지를 보장하지 않음"
+    ],
+    "initial_resources": {
+      "available_bytes": 123486445568,
+      "disk_free_bytes": 675190370304
+    },
+    "root_pid": 224089,
+    "root_start_ticks": 126906679,
+    "peak_at": "2026-11-26T17:06:26.244094+00:00",
+    "peak_per_pid_rss_bytes": {
+      "224089": 1565868032,
+      "224325": 49332224,
+      "224353": 0,
+      "225074": 104358170624
+    },
+    "peak_snapshot_errors": 0,
+    "last_sample_at": "2026-11-26T21:23:01.681834+00:00",
+    "current_rss_gib": 0.0,
+    "child_returncode": 0,
+    "reason": "child_exited",
+    "cleanup": {
+      "remaining_live_pids": [],
+      "errors": [],
+      "complete": true
+    },
+    "finished_at": "2026-11-26T21:23:01.736467+00:00",
+    "supervision_elapsed_seconds": 32161.278707511956
+  },
+  "protected_after": {
+    "manifest": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z/protected_after.jsonl",
+    "manifest_sha256": "4f1b7c0d0806cba43a3f5c9c80efb704de2a19af670611d31011982c1aa1bcb3",
+    "scope": "seven_cached_stages_plus_official_state_timing_and_completed_seed_evidence",
+    "regular_files": 37757,
+    "symlinks": 1,
+    "directories": 48,
+    "logical_bytes": 27186496724
+  },
+  "protected_files_unchanged": true,
+  "child_report": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z/child_report.json",
+  "runner_log": "/mnt/ssd4t/swupbl/experiments/gina/poi-binary-seed4-triage-recovery/20261126_122637_291177Z/supervisor_child.log",
+  "official_state": "INTERRUPTED",
+  "finished_at": "2026-11-26T21:23:43.387175+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": "THEIA_E3",
+  "approved": true,
+  "calibration_sha256": "a7a96b19406c438104d63ceb53fbe14065dd4065b077061672228d62210a39c9",
+  "k": 2,
+  "alpha": 1.0,
+  "epoch": 11,
+  "approval_method": "EXPLICIT_OPERATOR_CONFIRMATION",
+  "approved_at_utc": "2026-11-28T15:08:05.620037+00:00"
+}

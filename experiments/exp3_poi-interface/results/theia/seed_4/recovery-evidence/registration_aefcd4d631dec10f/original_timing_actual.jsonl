@@ -1,0 +1,4 @@
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 0, "duration_seconds": 2018.85, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 1, "duration_seconds": 1626.04, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 2, "duration_seconds": 47568.0, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}
+{"dataset": "THEIA_E3", "strategy": "binary", "seed": 3, "duration_seconds": 1591.99, "duration_type": "wall_clock", "training_evaluation_seconds": null, "triage_seconds": null}

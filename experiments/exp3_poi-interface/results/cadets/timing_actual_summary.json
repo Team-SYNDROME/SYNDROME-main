@@ -1,0 +1,62 @@
+{
+  "dataset": "CADETS_E3",
+  "duration_type": "wall_clock",
+  "strategies": {
+    "binary": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_seconds": {
+        "0": 1021.76,
+        "1": 1057.66,
+        "2": 988.39,
+        "3": 962.85,
+        "4": 984.96
+      },
+      "total_seconds": 5015.62,
+      "status": "COMPLETED"
+    },
+    "topk": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_seconds": {
+        "0": 36.42,
+        "1": 74.75,
+        "2": 18.79,
+        "3": 18.25,
+        "4": 18.98
+      },
+      "total_seconds": 167.19,
+      "status": "COMPLETED"
+    },
+    "dynamic": {
+      "completed_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_seconds": {
+        "0": 36.04,
+        "1": 617.25,
+        "2": 859.13,
+        "3": 37.51,
+        "4": 488.57
+      },
+      "total_seconds": 2038.5,
+      "status": "COMPLETED"
+    }
+  },
+  "status": "COMPLETED",
+  "dataset_total_seconds": 7221.31
+}

@@ -1,0 +1,373 @@
+{
+  "dataset": "CADETS_E3",
+  "code_base_commit": "438a05a7c55256f639e5b5945cf4828fe3ee078e",
+  "created_at_utc": "2026-11-24T02:19:57.180852+00:00",
+  "execution_state": "AUDITED",
+  "timing": {
+    "dataset": "CADETS_E3",
+    "duration_type": "wall_clock",
+    "strategies": {
+      "binary": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 1021.76,
+          "1": 1057.66,
+          "2": 988.39,
+          "3": 962.85,
+          "4": 984.96
+        },
+        "total_seconds": 5015.62,
+        "status": "COMPLETED"
+      },
+      "topk": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 36.42,
+          "1": 74.75,
+          "2": 18.79,
+          "3": 18.25,
+          "4": 18.98
+        },
+        "total_seconds": 167.19,
+        "status": "COMPLETED"
+      },
+      "dynamic": {
+        "completed_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed_seconds": {
+          "0": 36.04,
+          "1": 617.25,
+          "2": 859.13,
+          "3": 37.51,
+          "4": 488.57
+        },
+        "total_seconds": 2038.5,
+        "status": "COMPLETED"
+      }
+    },
+    "status": "COMPLETED",
+    "dataset_total_seconds": 7221.31
+  },
+  "records": [
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 0,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/triage/triage/87a2c45dcb0634c3a4caa71becd5ec37b2069262714f0d82cb149d59f9c51996/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/runner_seed0_binary.log",
+        "source_sha256": "d906f5014f7f3d46551103d1e6828bea93437948ecbb15d80f7cbaeaba7f756b"
+      },
+      "result_sha256": "13c7bd5a90f04a5e8ba003306e32ea969fcd614b1b8823fef4e3844733ca7b1d"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 1,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/triage/triage/d3cb52c7168e7c27caa23ecbb869529059e3d2b31af9cb9c6cf893256cdc77d0/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/runner_seed1_binary.log",
+        "source_sha256": "9acaaaec65598892042ed97d0a28eb36893665759dcb102c7dafa7c1cd28863f"
+      },
+      "result_sha256": "c9131079be2700d80d48fd5076356ad110bb0dbd3879312f99dc8f993b4258f2"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 2,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/triage/triage/c2b3c7686ef12159955f7f98fa55254eca5d4069c3e6f3a23647531a6103dfe1/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/runner_seed2_binary.log",
+        "source_sha256": "19559d7b53cf1b6e1f9f4192e69d2378ff6e428c9c00567fbabcf2340dac781c"
+      },
+      "result_sha256": "326609d1bbf09370ed20a2d51e4d6e25cceef7b9c08f872de757f16e9d405a56"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 3,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/triage/triage/3ab5cb1a68505371b7382381178df01f02df2adcf8bc1999dfb20555b78a35da/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/runner_seed3_binary.log",
+        "source_sha256": "7a410b34332b040ccf86ff2a323ac6b19c7aa26c9f18ccf630519c04a5f86046"
+      },
+      "result_sha256": "326609d1bbf09370ed20a2d51e4d6e25cceef7b9c08f872de757f16e9d405a56"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "binary",
+      "seed": 4,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/triage/triage/41ff65e45c2d63b2d4ba5fe8c04a9afada2c0b8482cbac1c4d84ea9b40746530/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/runner_seed4_binary.log",
+        "source_sha256": "ca0870d21511c1074f245f9a14d34a8f495e2cc3b8522d8c198343d318918bbc"
+      },
+      "result_sha256": "e8208b4e5c0a9af41431dea05de0b9b1136c19c1dab7963ac9b5ce22222c2418"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 0,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/triage/triage/3d2cfca9dbf183de8dff7bb713bc3ae178373d640acfd8def60caa16d91fb422/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/runner_seed0_topk.log",
+        "source_sha256": "2a3c26a10b218cf5200e014800d811edd18936db1231fa1825b86fd3792a9d25"
+      },
+      "result_sha256": "60ad44db5765f5a4d87cab7416a8aaaf8b3dffca8c22d411856c1e6ea37276c3"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 1,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/triage/triage/6c635135ec440918596e30bea87fa3ab0461e4052af71e256bab1de26f54513d/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/runner_seed1_topk.log",
+        "source_sha256": "229b90bb43a2300f96a930a469233b5c4eed558d8047a1b5f3e6067f9bc6c985"
+      },
+      "result_sha256": "f193e5da79636f0d39f382e8fc1df2931334e68d051e1dbe70d3a8b3713511bf"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 2,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/triage/triage/35dc324e29be5ecf2ba630288307a686f3739559602547e5a9e4e4453e66438a/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/runner_seed2_topk.log",
+        "source_sha256": "22f886ab21b667eb91365b15d5708ae9b2dbc94312844d0587e5496da252aec2"
+      },
+      "result_sha256": "326609d1bbf09370ed20a2d51e4d6e25cceef7b9c08f872de757f16e9d405a56"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 3,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/triage/triage/4bcf6981e32597694e119ce6935b3ca86a1195f8d748755c02ca64ebd92dad92/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/runner_seed3_topk.log",
+        "source_sha256": "31629297ed712abce5e4b1b88e889125e1a6a90b757d0a62ebbbfa7c107cc2e6"
+      },
+      "result_sha256": "326609d1bbf09370ed20a2d51e4d6e25cceef7b9c08f872de757f16e9d405a56"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "topk",
+      "seed": 4,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/triage/triage/35902dcb71f3fa429876f06b5e9f1ff48ee82719953c5792ef6bb71aaf032270/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/runner_seed4_topk.log",
+        "source_sha256": "2f400e8fa326828450b83dc0bd714e1fdf1851cc8d7e195df2478f6b3f3bd9c2"
+      },
+      "result_sha256": "71768f478dd467499af6fca88ce300162ca38e670773789ed29ff570e0b63edd"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 0,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/triage/triage/c1c09e630d1f366156e0bb399fef484f2a59c47939b7e63bc52f1cc7190531f2/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_0/runner_seed0_dynamic.log",
+        "source_sha256": "eecd4c6b547442bcd3a041c22fc2bb25f642c9c9d7c0bac755d33b70e24f3935"
+      },
+      "result_sha256": "78b3e10ff84e7e6984955ba7dd186fe63f05817824cc046ab0b72fb44c35d67e"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 1,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/triage/triage/20fc17c05d4e1f4f9fdea1e0e083259a070ec087350ba8d5d5c36be0da9a8626/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_1/runner_seed1_dynamic.log",
+        "source_sha256": "05aff7a3406b0e103fed750c914f29f3ef92c92d165aecadfb1da2768ccd1348"
+      },
+      "result_sha256": "46877b053031b687fdfe2f02aac57bab7770a325fd3440f9667fefd46893c8ad"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 2,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/triage/triage/39c979fd022b870e76eb718b7ac9f641294f801040baf3fb663af7426fbf6e6c/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_2/runner_seed2_dynamic.log",
+        "source_sha256": "6ab967c05c1788416bdfc9922deca0af12d9061436d31c52233ab2d9a8b9de33"
+      },
+      "result_sha256": "9e1f620e390e0d2484726d73780ca04aace6c444a32ec2d4a017a6e3b9c803c6"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 3,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/triage/triage/8fff9a26a94f404d13a5f636829bb29e77451a3ec57c0450961ab624b72d4f40/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_3/runner_seed3_dynamic.log",
+        "source_sha256": "d09999775f1be36cc4edb7b53500f154977507abcb06af516e110da5d1cbd888"
+      },
+      "result_sha256": "43a7e1fe8511a2457cc74dfc59b3df127d0ae773a06e9663471b90bad1b42aa5"
+    },
+    {
+      "dataset": "CADETS_E3",
+      "strategy": "dynamic",
+      "seed": 4,
+      "state": "COMPLETED",
+      "artifact_verified": true,
+      "poi": {
+        "status": "SCHEMA_REVIEW_REQUIRED",
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/triage/triage/f4d6b460dbedfd7d57be88e946ae5d8f13722d970cdc862219ad6f5b6de36bce/CADETS_E3/tracing_graphs/component_degree_detailed.csv",
+        "reason": "CSV 열 형식 확인 필요"
+      },
+      "metrics": {
+        "status": "PENDING",
+        "before": {},
+        "after": {},
+        "source": "/mnt/ssd4t/swupbl/experiments/poi/cadets/seed_4/runner_seed4_dynamic.log",
+        "source_sha256": "897c5112be5beb1a95de1a4e31718be2a27612a67cd468b387efb064702af8ae"
+      },
+      "result_sha256": "ef6b1862fce1d052bb73be30854e3e90c9033f27caf77e1529027ded80aa348a"
+    }
+  ],
+  "verified_jobs": 15,
+  "metrics_complete": false,
+  "research_limitation": "기존 triage.py에서 Test MCC 최대값으로 model epoch를 선택하는 코드 확인. 성능 비교의 독립적 Test 평가 한계 검토 필요."
+}
